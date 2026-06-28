@@ -1,0 +1,9 @@
+# Nix build outputs
+result
+result-*
+
+# direnv
+.direnv/
+
+# macOS cruft (in case the repo is touched from a Mac)
+.DS_Store
